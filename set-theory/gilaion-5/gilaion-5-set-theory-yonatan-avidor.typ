@@ -37,7 +37,7 @@
 
   #text(size: 22pt, weight: "bold")[תורת הקבוצות - 104293] \
   #v(0.5em)
-  #text(size: 18pt)[גיליון 4]
+  #text(size: 18pt)[גיליון 5]
 
   #v(1cm)
   #text(size: 14pt)[יונתן אבידור - 214269565]
