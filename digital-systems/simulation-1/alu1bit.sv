@@ -61,7 +61,7 @@ NAND2 #(
         .b(b),
         .cin(cin),
         .a_ns(g5_out),
-        //.cout(cout),
+        .cout(cout),
         s.(add_s)
     );
 
