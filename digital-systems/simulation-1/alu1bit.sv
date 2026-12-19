@@ -51,18 +51,28 @@ NAND2 #(
       .Tpdlh(7),
       .Tpdlh(7)
     ) g5 (
-      .A(g6_out),
-      .B(g6_out),
-      .Z(g7_out)
+    .A(op[0]),
+    .B(op[1]),
+    .Z(g5_out)
   );
 
+    fas fas1 (
+        .a(a),
+        .b(b),
+        .cin(cin),
+        .a_ns(g5_out),
+        //.cout(cout),
+        s.(add_s)
+    );
+
     
-  mux4 mymux (
-      .d0 (op[0]),
-      .d1 (b),
-      .d3 (0'b1),
-      .sel(a),
-      .z  (s)
+  mux4 mux1 (
+      .d0 (g2_out),
+      .d1 (g4_out),
+      .d2 (add_s),
+      .d3 (add_s),
+      .sel(op[0],op[1]),
+      .z(s)
   );
 
   // End of your code
