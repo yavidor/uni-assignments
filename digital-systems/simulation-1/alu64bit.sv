@@ -1,17 +1,22 @@
 // 64-bit ALU template
 module alu64bit (
-    input logic [63:0] a,    // Input bit a
-    input logic [63:0] b,    // Input bit b
-    input logic cin,         // Carry in
-    input logic [1:0] op,    // Operation
-    output logic [63:0] s,   // Output S
-    output logic cout        // Carry out
+    input  logic [63:0] a,    // Input bit a
+    input  logic [63:0] b,    // Input bit b
+    input  logic        cin,  // Carry in
+    input  logic [ 1:0] op,   // Operation
+    output logic [63:0] s,    // Output S
+    output logic        cout  // Carry out
 );
 
-// Put your code here
-// ------------------
+  // Put your code here
+  // ------------------
 
+  genvar i;
+  generate
+    for (i = 0; i < 64; i++) begin
 
-// End of your code
+    end
+  endgenerate
+  // End of your code
 
 endmodule
