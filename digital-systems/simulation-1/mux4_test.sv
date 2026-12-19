@@ -36,6 +36,4 @@ module mux4_test;
       .sel(sel),
       .z  (z1)
   );
-  // End of your code
-
 endmodule
