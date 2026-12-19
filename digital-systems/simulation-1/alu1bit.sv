@@ -8,14 +8,71 @@ module alu1bit (
     output logic       cout  // Carry out
 );
 
+    logic g1_out, g2_out, g3_out, g4_out, g5_out, add_s
   // Put your code here
   // ------------------
-  mux4 mymux (
-      .d0 (a),
-      .d1 (b),
-      .d3 (0'b1),
-      .sel(a),
-      .z  (s)
+    OR2 #(
+      .Tpdlh(4),
+      .Tpdlh(4)
+    ) g1 (
+        .A(a),
+        .B(b),
+        .Z(g1_out)
+  );
+
+    NAND2 #(
+      .Tpdlh(7),
+      .Tpdlh(7)
+    ) g2 (
+        .A(g1_out),
+        .B(g1_out),
+        .Z(g2_out)
+  );
+
+  XNOR2 #(
+      .Tpdlh(6),
+      .Tpdhl(6)
+  ) g3 (
+      .A(a),
+      .B(b),
+      .Z(g3_out)
+  );
+
+NAND2 #(
+      .Tpdlh(7),
+      .Tpdlh(7)
+) g4 (
+    .A(g3_out),
+    .B(g3_out),
+    .Z(g4_out)
+  );
+
+NAND2 #(
+      .Tpdlh(7),
+      .Tpdlh(7)
+    ) g5 (
+    .A(op[0]),
+    .B(op[1]),
+    .Z(g5_out)
+  );
+
+    fas fas1 (
+        .a(a),
+        .b(b),
+        .cin(cin),
+        .a_ns(g5_out),
+        .cout(cout),
+        s.(add_s)
+    );
+
+    
+  mux4 mux1 (
+      .d0 (g2_out),
+      .d1 (g4_out),
+      .d2 (add_s),
+      .d3 (add_s),
+      .sel(op[0],op[1]),
+      .z(s)
   );
 
   // End of your code
