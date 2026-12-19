@@ -10,7 +10,13 @@ module alu1bit (
 
   // Put your code here
   // ------------------
-
+  mux4 mymux (
+      .d0 (a),
+      .d1 (b),
+      .d3 (0'b1),
+      .sel(a),
+      .z  (s)
+  );
 
   // End of your code
 

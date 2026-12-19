@@ -1,0 +1,254 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/yavidor/uni-assignments/digital-systems/simulation-1
+valu1bit
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1797685468
+!i10b 1
+!s100 BzK8Z1CR[ZDj1]=Y_JGD<0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IGZ?de]oGZYWKon^_;WZc=1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+w1797685447
+8alu1bit.sv
+Falu1bit.sv
+!i122 4
+L0 2 22
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1797685468.000000
+!s107 alu1bit.sv|
+!s90 -reportprogress|300|alu1bit.sv|
+!i113 1
+Z5 tCvgOpt 0
+valu64bit
+R1
+Z6 !s110 1797685233
+!i10b 1
+!s100 _5kNQRF?kCU?foOl4H_3m3
+R2
+IJXlnz^J;bkccQ[4b2olo60
+R3
+S1
+R0
+Z7 w1797609081
+8alu64bit.sv
+Falu64bit.sv
+!i122 0
+L0 2 16
+R4
+r1
+!s85 0
+31
+Z8 !s108 1797685233.000000
+Z9 !s107 work|shtut_tb.sv|mux4_test.sv|mux4.sv|mux2.sv|libtest.sv|libcells|fas_test.sv|fas.sv|alu64bit_test.sv|alu64bit.sv|alu1bit.sv|
+Z10 !s90 -reportprogress|300|alu1bit.sv|alu64bit.sv|alu64bit_test.sv|fas.sv|fas_test.sv|libcells|libtest.sv|mux2.sv|mux4.sv|mux4_test.sv|shtut_tb.sv|work|
+!i113 1
+R5
+valu64bit_test
+R1
+R6
+!i10b 1
+!s100 A]kh37LUF;fTmSTHH_L[<2
+R2
+I_m5BLTGEibaFD9cWEBPmR3
+R3
+S1
+R0
+R7
+8alu64bit_test.sv
+Falu64bit_test.sv
+!i122 0
+Z11 L0 2 9
+R4
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R5
+vfas_test
+R1
+R6
+!i10b 1
+!s100 TR8oH]N`;<I08YokT0VaX0
+R2
+I2<F3;X8Xh<K;JYP;>>Zhf3
+R3
+S1
+R0
+R7
+8fas_test.sv
+Ffas_test.sv
+!i122 0
+R11
+R4
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R5
+vmux2
+R1
+!s110 1797685245
+!i10b 1
+!s100 2PEdYn5V6m1gg3i;D_6Sm0
+R2
+IgR9A_<jf]HZ@@n?gfX<Qz0
+R3
+S1
+R0
+w1797685195
+8mux2.sv
+Fmux2.sv
+!i122 2
+L0 2 63
+R4
+r1
+!s85 0
+31
+!s108 1797685245.000000
+!s107 mux2.sv|
+!s90 -reportprogress|300|mux2.sv|
+!i113 1
+R5
+vmux4
+R1
+!s110 1797686207
+!i10b 1
+!s100 5>EOPYMG1NhOJ=?4P0A5T1
+R2
+IagGU2O`j6XSDd?]<`;CS63
+R3
+S1
+R0
+w1797686076
+8mux4.sv
+Fmux4.sv
+!i122 6
+L0 2 33
+R4
+r1
+!s85 0
+31
+!s108 1797686207.000000
+!s107 mux4.sv|
+!s90 -reportprogress|300|mux4.sv|
+!i113 1
+R5
+vmux4_test
+R1
+!s110 1797687755
+!i10b 1
+!s100 GQDGWN2MOB>]j[jf[f:P92
+R2
+IBmAjQAL2:R:2c32UF[CQ50
+R3
+S1
+R0
+w1797687747
+8mux4_test.sv
+Fmux4_test.sv
+!i122 13
+L0 2 40
+R4
+r1
+!s85 0
+31
+!s108 1797687755.000000
+!s107 mux4_test.sv|
+!s90 -reportprogress|300|mux4_test.sv|
+!i113 1
+R5
+vNAND2
+R1
+Z12 !s110 1797685269
+!i10b 1
+!s100 nV_[P_8gj[]?i<@HDENLl2
+R2
+IlXO459gEcm;]5]K[b9[821
+R3
+S1
+R0
+w1564824292
+8libcells/NAND2.sv
+Flibcells/NAND2.sv
+!i122 3
+Z13 L0 1 12
+R4
+r1
+!s85 0
+31
+Z14 !s108 1797685269.000000
+Z15 !s107 libcells/XNOR2.sv|libcells/OR2.sv|libcells/NAND2.sv|
+Z16 !s90 -reportprogress|300|libcells/NAND2.sv|libcells/OR2.sv|libcells/XNOR2.sv|
+!i113 1
+R5
+n@n@a@n@d2
+vOR2
+R1
+R12
+!i10b 1
+!s100 TKP6Xe513KabBIJNZ^OmL2
+R2
+I0iI5_iXMT4Q7i?KEf[N]O0
+R3
+S1
+R0
+w1564824304
+8libcells/OR2.sv
+Flibcells/OR2.sv
+!i122 3
+R13
+R4
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R5
+n@o@r2
+vXNOR2
+R1
+R12
+!i10b 1
+!s100 gL:>B`z7><3OLI<>>SCg93
+R2
+IhoPC_jLXLRUdRzB6hF8L70
+R3
+S1
+R0
+w1564824314
+8libcells/XNOR2.sv
+Flibcells/XNOR2.sv
+!i122 3
+R13
+R4
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R5
+n@x@n@o@r2

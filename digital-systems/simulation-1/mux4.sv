@@ -1,4 +1,4 @@
-// 4->1 multiplexer template
+// 4->1 multiplexer
 module mux4 (
     input  logic       d0,   // Data input 0
     input  logic       d1,   // Data input 1
@@ -17,14 +17,14 @@ module mux4 (
       .z  (g1_out)
   );
 
-  mux2 g1 (
+  mux2 g2 (
       .d0 (d2),
       .d1 (d3),
       .sel(sel[0]),
       .z  (g2_out)
   );
 
-  mux2 g1 (
+  mux2 g3 (
       .d0 (g1_out),
       .d1 (g2_out),
       .sel(sel[1]),

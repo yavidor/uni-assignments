@@ -1,10 +1,22 @@
-// Full Adder/Subtractor test bench template
+// Full Adder/Subtractor test bench
 module fas_test;
 
-// Put your code here
-// ------------------
+  // Input wires
+  logic a;
+  logic b;
+  logic cin;
 
+  // Control wire
+  logic a_ns;
 
-// End of your code
+  // Output wire
+  logic s1;
+
+  initial begin
+    a = 1'b0;
+    b = 1'b1;
+    cin = 1'b
+  end
+
 
 endmodule

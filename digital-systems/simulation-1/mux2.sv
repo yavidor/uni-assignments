@@ -1,4 +1,4 @@
-// 2->1 multiplexer template
+// 2->1 multiplexer
 module mux2 (
     input  logic d0,   // Data input 0
     input  logic d1,   // Data input 1
@@ -59,6 +59,6 @@ module mux2 (
   ) g_6 (
       .A(g3_out),
       .B(g5_out),
-      .Z(Z)
+      .Z(z)
   );
 endmodule
