@@ -1,4 +1,4 @@
-// 1-bit ALU template
+// 1-bit ALU
 module alu1bit (
     input  logic       a,    // Input bit a
     input  logic       b,    // Input bit b

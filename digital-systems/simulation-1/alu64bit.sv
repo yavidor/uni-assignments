@@ -8,13 +8,17 @@ module alu64bit (
     output logic        cout  // Carry out
 );
 
+  // The wires that carries the cout of one 1bit alu to the cin of the next
   logic [63:0] inner_wires;
+
   genvar i;
   generate
     for (i = 0; i < 64; i++) begin
       alu1bit onebit (
           .a(a[i]),
           .b(b[i]),
+          // The first 1bit alu gets its cin straight from the input and not
+          // from a previous alu
           .cin(i == 0 ? cin : inner_wires[i-1]),
           .op(op),
           .s(s[i]),
@@ -22,5 +26,6 @@ module alu64bit (
       );
     end
   endgenerate
+  // Connect the cout of the last 1bit alu to the cout output
   assign cout = inner_wires[63];
 endmodule

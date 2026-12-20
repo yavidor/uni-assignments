@@ -13,25 +13,17 @@ module alu64bit_test;
 
 
   initial begin
-    // Set initial values, a = max, rest are 0
+    // Set initial values, a = 0, b = 2^(64)-1, cin = 1, op = 2 (addition)
     a   = 0;
     b   = {{63{1'b1}}, 1'b0};
     cin = 1;
     op  = 2'b10;
-    // Wait 50ps in order for everything to settle + padding to 50 for
+    // Wait 2000ps in orde for everything to settle + padding to 2000 for
     // convience when simulating
     #2000;
-    // Set the a input to 0
+    // Set the a input to 1
     a = 1;
     #2000;
-
-    // a   = 0;
-    // b   = {{63{1'b1}}, 1'b0};
-    // op  = 2'b10;
-    // cin = 1;
-    // #2000;
-    // a = 1;
-    // #2000;
   end
 
   alu64bit longest_tpd (
@@ -42,4 +34,5 @@ module alu64bit_test;
       .s(s1),
       .cout(cout1)
   );
+
 endmodule
