@@ -14,6 +14,7 @@ module fas_test;
   logic cout1;
 
   initial begin
+    // Set initial values
     a = 1'b1;
     b = 1'b0;
     cin = 1'b0;

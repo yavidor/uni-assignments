@@ -11,268 +11,292 @@ cModel Technology
 Z0 d/home/yavidor/uni-assignments/digital-systems/simulation-1
 valu1bit
 Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
-!s110 1797685468
+Z2 !s110 1797766923
 !i10b 1
-!s100 BzK8Z1CR[ZDj1]=Y_JGD<0
-Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
-IGZ?de]oGZYWKon^_;WZc=1
-Z3 VDg1SIo80bB@j0V0VzS_@n1
+!s100 hV`4:IZfiF0WX;bV@TOGn2
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IAmHRzOLzVJHea<T_6=:c=0
+Z4 VDg1SIo80bB@j0V0VzS_@n1
 S1
 R0
-w1797685447
+w1797700656
 8alu1bit.sv
 Falu1bit.sv
-!i122 4
-L0 2 22
-Z4 OV;L;2020.1;71
+!i122 62
+L0 2 75
+Z5 OV;L;2020.1;71
 r1
 !s85 0
 31
-!s108 1797685468.000000
-!s107 alu1bit.sv|
-!s90 -reportprogress|300|alu1bit.sv|
+Z6 !s108 1797766923.000000
+Z7 !s107 shtut_tb.sv|mux4_test.sv|mux4.sv|mux2.sv|libtest.sv|fas_test.sv|fas.sv|alu64bit_test.sv|alu64bit.sv|alu1bit.sv|
+Z8 !s90 -reportprogress|300|alu1bit.sv|alu64bit.sv|alu64bit_test.sv|fas.sv|fas_test.sv|libtest.sv|mux2.sv|mux4.sv|mux4_test.sv|shtut_tb.sv|
 !i113 1
-Z5 tCvgOpt 0
+Z9 tCvgOpt 0
 valu64bit
 R1
-Z6 !s110 1797685233
+Z10 !s110 1797768864
 !i10b 1
-!s100 _5kNQRF?kCU?foOl4H_3m3
-R2
-IJXlnz^J;bkccQ[4b2olo60
+!s100 gAgzOZNDB2EQ[SL>Qb2BN3
 R3
+IR5R14327HQBF^NOSJYM9W1
+R4
 S1
 R0
-Z7 w1797609081
+w1797766384
 8alu64bit.sv
 Falu64bit.sv
-!i122 0
-L0 2 16
-R4
+!i122 101
+L0 2 25
+R5
 r1
 !s85 0
 31
-Z8 !s108 1797685233.000000
-Z9 !s107 work|shtut_tb.sv|mux4_test.sv|mux4.sv|mux2.sv|libtest.sv|libcells|fas_test.sv|fas.sv|alu64bit_test.sv|alu64bit.sv|alu1bit.sv|
-Z10 !s90 -reportprogress|300|alu1bit.sv|alu64bit.sv|alu64bit_test.sv|fas.sv|fas_test.sv|libcells|libtest.sv|mux2.sv|mux4.sv|mux4_test.sv|shtut_tb.sv|work|
+Z11 !s108 1797768864.000000
+!s107 alu64bit.sv|
+!s90 -reportprogress|300|alu64bit.sv|
 !i113 1
-R5
+R9
 valu64bit_test
 R1
-R6
+R10
 !i10b 1
-!s100 A]kh37LUF;fTmSTHH_L[<2
-R2
-I_m5BLTGEibaFD9cWEBPmR3
+!s100 L]3R?c=`^f=5U1ccZT8@90
 R3
+I_cc1O0:LaA1R^`Ai382]73
+R4
 S1
 R0
-R7
+w1797768859
 8alu64bit_test.sv
 Falu64bit_test.sv
-!i122 0
-L0 2 9
-R4
+!i122 102
+L0 2 44
+R5
 r1
 !s85 0
 31
-R8
-R9
-R10
+R11
+!s107 alu64bit_test.sv|
+!s90 -reportprogress|300|alu64bit_test.sv|
 !i113 1
-R5
+R9
 vfas
 R1
-!s110 1797690567
+Z12 !s110 1797766939
 !i10b 1
 !s100 ^1HHMeMlhlKS=]zCZ`?OV0
-R2
-I0d<::m4L2A53iA_zD^UV`1
 R3
+I0d<::m4L2A53iA_zD^UV`1
+R4
 S1
 R0
-w1797690548
+w1797690724
 8fas.sv
 Ffas.sv
-!i122 16
+!i122 66
 L0 2 102
-R4
+R5
 r1
 !s85 0
 31
-!s108 1797690567.000000
-!s107 fas.sv|
-!s90 -reportprogress|300|fas.sv|
+Z13 !s108 1797766939.000000
+Z14 !s107 mux2.sv|mux4.sv|fas.sv|
+Z15 !s90 -reportprogress|300|fas.sv|mux4.sv|mux2.sv|
 !i113 1
-R5
+R9
 vfas_test
 R1
-!s110 1797690574
-!i10b 1
-!s100 KjUFk9<L`0@T48GV_d_?]2
 R2
-IhoONkC1dT1nBInkfzOZY>3
+!i10b 1
+!s100 ]^7mMPfXVRC1g6?VE`0[c3
 R3
+ImIOPXanmbVR:hCz9XGOdY0
+R4
 S1
 R0
-w1797690093
+w1797766907
 8fas_test.sv
 Ffas_test.sv
-!i122 17
-L0 2 42
-R4
+!i122 62
+L0 2 43
+R5
 r1
 !s85 0
 31
-!s108 1797690574.000000
-!s107 fas_test.sv|
-!s90 -reportprogress|300|fas_test.sv|
+R6
+R7
+R8
 !i113 1
+R9
+vlibtest
+R1
+R2
+!i10b 1
+!s100 DEbk>YhL;gO3^HoFzU1TR3
+R3
+I[lAaPU:n6T0GAmUT:4Ndh1
+R4
+S1
+R0
+w1797609081
+8libtest.sv
+Flibtest.sv
+!i122 62
+L0 5 51
 R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
 vmux2
 R1
-!s110 1797685245
+R12
 !i10b 1
 !s100 2PEdYn5V6m1gg3i;D_6Sm0
-R2
-IgR9A_<jf]HZ@@n?gfX<Qz0
 R3
+IgR9A_<jf]HZ@@n?gfX<Qz0
+R4
 S1
 R0
 w1797685195
 8mux2.sv
 Fmux2.sv
-!i122 2
+!i122 66
 L0 2 63
-R4
+R5
 r1
 !s85 0
 31
-!s108 1797685245.000000
-!s107 mux2.sv|
-!s90 -reportprogress|300|mux2.sv|
+R13
+R14
+R15
 !i113 1
-R5
+R9
 vmux4
 R1
-!s110 1797686207
+R12
 !i10b 1
 !s100 5>EOPYMG1NhOJ=?4P0A5T1
-R2
-IagGU2O`j6XSDd?]<`;CS63
 R3
+IagGU2O`j6XSDd?]<`;CS63
+R4
 S1
 R0
 w1797686076
 8mux4.sv
 Fmux4.sv
-!i122 6
+!i122 66
 L0 2 33
-R4
+R5
 r1
 !s85 0
 31
-!s108 1797686207.000000
-!s107 mux4.sv|
-!s90 -reportprogress|300|mux4.sv|
+R13
+R14
+R15
 !i113 1
-R5
+R9
 vmux4_test
 R1
-!s110 1797687755
-!i10b 1
-!s100 GQDGWN2MOB>]j[jf[f:P92
 R2
-IBmAjQAL2:R:2c32UF[CQ50
+!i10b 1
+!s100 ;QKIj0bmE87ZSX=3k2W4o0
 R3
+IWWBK`kPk^NHO>mYn<PV4]2
+R4
 S1
 R0
-w1797687747
+w1797689822
 8mux4_test.sv
 Fmux4_test.sv
-!i122 13
-L0 2 40
-R4
+!i122 62
+L0 2 38
+R5
 r1
 !s85 0
 31
-!s108 1797687755.000000
-!s107 mux4_test.sv|
-!s90 -reportprogress|300|mux4_test.sv|
+R6
+R7
+R8
 !i113 1
-R5
+R9
 vNAND2
 R1
-Z11 !s110 1797685269
+Z16 !s110 1797685269
 !i10b 1
 !s100 nV_[P_8gj[]?i<@HDENLl2
-R2
-IlXO459gEcm;]5]K[b9[821
 R3
+IlXO459gEcm;]5]K[b9[821
+R4
 S1
 R0
 w1564824292
 8libcells/NAND2.sv
 Flibcells/NAND2.sv
 !i122 3
-Z12 L0 1 12
-R4
+Z17 L0 1 12
+R5
 r1
 !s85 0
 31
-Z13 !s108 1797685269.000000
-Z14 !s107 libcells/XNOR2.sv|libcells/OR2.sv|libcells/NAND2.sv|
-Z15 !s90 -reportprogress|300|libcells/NAND2.sv|libcells/OR2.sv|libcells/XNOR2.sv|
+Z18 !s108 1797685269.000000
+Z19 !s107 libcells/XNOR2.sv|libcells/OR2.sv|libcells/NAND2.sv|
+Z20 !s90 -reportprogress|300|libcells/NAND2.sv|libcells/OR2.sv|libcells/XNOR2.sv|
 !i113 1
-R5
+R9
 n@n@a@n@d2
 vOR2
 R1
-R11
+R16
 !i10b 1
 !s100 TKP6Xe513KabBIJNZ^OmL2
-R2
-I0iI5_iXMT4Q7i?KEf[N]O0
 R3
+I0iI5_iXMT4Q7i?KEf[N]O0
+R4
 S1
 R0
 w1564824304
 8libcells/OR2.sv
 Flibcells/OR2.sv
 !i122 3
-R12
-R4
+R17
+R5
 r1
 !s85 0
 31
-R13
-R14
-R15
+R18
+R19
+R20
 !i113 1
-R5
+R9
 n@o@r2
 vXNOR2
 R1
-R11
+R16
 !i10b 1
 !s100 gL:>B`z7><3OLI<>>SCg93
-R2
-IhoPC_jLXLRUdRzB6hF8L70
 R3
+IhoPC_jLXLRUdRzB6hF8L70
+R4
 S1
 R0
 w1564824314
 8libcells/XNOR2.sv
 Flibcells/XNOR2.sv
 !i122 3
-R12
-R4
+R17
+R5
 r1
 !s85 0
 31
-R13
-R14
-R15
+R18
+R19
+R20
 !i113 1
-R5
+R9
 n@x@n@o@r2
