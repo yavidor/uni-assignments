@@ -13,16 +13,16 @@ module alu64bit_test;
 
 
   initial begin
-    // Set initial values, a = 0, b = 2^(64)-1, cin = 1, op = 2 (addition)
+    // Set initial values, a = 0, b = 0, cin = 1, op = 2b'10 (addition)
     a   = 0;
-    b   = {{63{1'b1}}, 1'b0};
+    b   = 0;
     cin = 1;
     op  = 2'b10;
     // Wait 2000ps in orde for everything to settle + padding to 2000 for
     // convience when simulating
     #2000;
-    // Set the a input to 1
-    a = 1;
+    // Set the op input to 2b'11 (subtraction)
+    op = 2'b11;
     #2000;
   end
 
@@ -34,5 +34,4 @@ module alu64bit_test;
       .s(s1),
       .cout(cout1)
   );
-
 endmodule

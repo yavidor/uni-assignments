@@ -52,13 +52,47 @@
 == סעיף ב'
 יהיו $A prec.eq B$ ו-$C prec.eq D$, כאשר כאשר $C != emptyset$. הסיקו מסעיף א' כי
 $
-C^A prec.eq D^B
+  C^A prec.eq D^B
 $
 == סעיף ג'
 תנו דוגמה המראה שלא ניתן להשמיט את ההנחה $C != emptyset$ מסעיף ב'.
 = פתרון 1
 == סעיף א'
-נשים לב כי מכיוון ש-$U subset.eq V$ מתקיים $V=U union.sq (V without U)$
+נשים לב כי מכיוון ש-$U subset.eq V$ מתקיים $V=U union.sq (V without U)$, ולכן מחשבון עוצמות
+$
+  C^(V) approx C^(U) times C^(V without U)
+$
+כעת נוכיח כי $C^U prec.eq C^(U) times C^(V without U)$ בכך שנבנה פונקציה חח"ע\
+נשים לב כי $C != emptyset$ לכן בהכרח קיימת פונקציה $g: V without U -> C$, כעת נגדיר
+$
+  F:C^U ->C^U times C^(V without U)\
+  (f: U -> C) mapsto (f, g)
+$
+נראה כי $F$ חח"ע,
+יהיו $f_1, f_2 in C^U$ כך ש-$F(f_1)=F(f_2)$\
+כלומר $(f_1,g) = (f_2,g)$, משוויון זוגות סדורים נקבל כי $f_1 = f_2$ ואכן מדובר בפונקציה חח"ע.\
+מצאנו פונקציה חח"ע $F in(C^U times C^(V without U))^(C^U)$ לכן $C^U prec.eq C^(U) times C^(V without U)$\ מטרנזיטיביות שוויון עוצמות ומכך ש$approx$ הוא תנאי חזק יותר מ-$prec.eq$ נקבל כי
+$
+  C^U prec.eq C^U times C^(V without U) approx C^V ==> C^U prec.eq C^V
+$
+כנדרש\
+$qed$
 == סעיף ב'
 == סעיף ג'
+#pagebreak()
+= שאלה 2
+תהי $(A,<)$ קבוצה סדורה לינארית, ויהי $tilde$ יחס שקילות על $A$. קבוצה $C subset.eq A$ נקראת *קמורה* אם
+$
+  forall x,z in C, forall y in A. (x<y and y<z) ==> y in C
+$
+נגדיר יחס על קבוצת המנה: לכל $C,D in A \/ ~$
+$
+  C<' D <==> (C != D and (exists x in C, exists y in D. x<y))
+$
+הנוסחה מגדירה יחס, אך הוא אינו בהכרח יחס סדר.
+== סעיף א'
+הוכיחו ש-$<'$ הוא יחס סדר אם ורק אם כל מחלקת שקילות קמורה. הוכיחו שבמקרה זה הסדרה עלקבוצת המנה לינארי.
+== סעיף ב'
+נניח שכל מחלקות השקילות קמורות וש-$(A,<)$ סדורה היטב.\ הוכיחו שגם $(A\/tilde,<')$ סדורה היטב.
+= פתרון 2
 #pagebreak()
