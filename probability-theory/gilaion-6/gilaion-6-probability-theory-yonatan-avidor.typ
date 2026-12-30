@@ -214,10 +214,54 @@ $
   Var(X) >= b^2
 $
 == Section C
-IN each of the previous parts, characterize all the distributions of $X$ for which equality holds.
+In each of the previous parts, characterize all the distributions of $X$ for which equality holds.
 = Answer 3
+== Section A
+We've shown in class that $EE [(X- c)^2]$ is minimized by $EE X$, or in other words
+$
+  forall c in RR. Var(X) <= EE[(X-c)^2]
+$
+In particular, this holds for $c= (a+b)/2$
+$
+  Var(X) <= EE[(X- (a+b)/2 )^2]
+$
+Note that
+$
+  PP(a <= X <= b) = 1 ==> PP(a- c <= X -c <= b - c) = 1\
+  PP (-(b-a)/2 <= X - (a+b)/2 <= (b-a)/2) = 1 ==> PP(abs(X-(a+b)/2) <= (b-a)/2) = 1
+$
+We can square both sides and get
+$
+  (X-(a+b)/2)^2 <= (b-a)^2/4
+$
+With probability $1$.\
+If we take the expectation of both sides we'll get
+$
+  EE[(X-(a+b)/2)^2] <= (b-a)^2/4
+$
+And form the inequality we got earlier we have
+$
+  Var(X) <= EE[(X- (a+b)/2 )^2] <= (b-a)^2/4
+$
+$qed$
+== Section B
+We know that inside the $b$-neighborhood of $a$, $F_X$ is constant.\
+In other words $forall x<y in (a-b,a+b). F_X (y) - F_X (x) = 0$, so $PP(x<X<=y)=0$, taking the limit to $x-> a-b, y->a+b$ gets us
+$
+  PP(a-b<X<a+b) = 0 ==> PP(abs(X-a) < b) = 0\
+  ==> PP(abs(X-a)>= b) =1 ==> PP((X-a)^2 >= b^2)=1
+$
+Since events with probability $0$ contribute nothing to the expectation, we can take the expectation of both sides of $(X-a)^2 >= b^2$
+$
+  EE[(X-a)^2] >= EE[b^2] = b^2
+$
+Since $EE X = a, EE [(X-a)^2] = EE[(X - EE X)^2] = Var(X)$, therefore
+$
+  Var(X) >= b^2
+$
+$qed$
 #pagebreak()
-= Question 4- Waiting for the first arrival
+= Question 4 - Waiting for the first arrival
 Let $T_1,...,T_n$ be independent random variables distributed according to $Exp(lambda)$, where $lambda>0$.\
 These random variables represent the arrival times of $n$ people.\
 Let
